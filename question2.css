@@ -1,0 +1,26 @@
+ 
+.container{
+    height: 350px;
+    width: 600px;
+    border: 2px solid rgb(0, 0, 0);
+    text-align: center;
+    padding: 15px;
+}
+.inner{
+    display: inline-block;
+    height: 230px;
+    width: 180px;
+    margin: auto;
+    background-color: rgb(0, 255, 255);
+    text-align: center;
+    line-height: 100px;
+}
+.inner1 {
+    background-color: #b5b32e;
+}
+.inner2 {
+    background-color: #db11ca;
+}
+.inner3 {
+    background-color: #1485d6;
+}
